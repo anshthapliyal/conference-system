@@ -71,6 +71,6 @@ flowchart TD
 
 ## Testing
 
-`AdminServiceImplTest` and `SuperAdminServiceImplTest` contain 67 unit tests written with JUnit 5 and Mockito
+`AdminServiceImplTest` and `SuperAdminServiceImplTest` contain 65 unit tests written with JUnit 5 and Mockito
 (`@ExtendWith(MockitoExtension.class)`, `@Mock`, `@InjectMocks`). Repositories and collaborators are mocked,
 so the tests run without a database. SonarQube settings are in `pom.xml`.

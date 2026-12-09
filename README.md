@@ -19,7 +19,7 @@ for them, and opt-in conferences go through an approval workflow. Access control
 - **Cross-cutting concerns with Spring AOP:** method-timing, logging and input-validation aspects keep that
   code out of the services.
 - **Stateless JWT authentication** with BCrypt-hashed passwords.
-- **Unit tests:** 67 JUnit 5 and Mockito tests for the admin and super-admin services, with SonarQube
+- **Unit tests:** 65 JUnit 5 and Mockito tests for the admin and super-admin services, with SonarQube
   configuration for code-quality analysis.
 - **API documentation** with Swagger UI (springdoc-openapi).
 
