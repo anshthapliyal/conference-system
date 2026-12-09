@@ -37,4 +37,8 @@ build/
 # =========================
 .env
 .env.*
+!.env.example
 
+
+# SonarQube scanner output
+.scannerwork/

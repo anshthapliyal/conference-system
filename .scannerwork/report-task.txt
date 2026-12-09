@@ -1,6 +1,0 @@
-projectKey=Conference
-serverUrl=http://localhost:9000
-serverVersion=25.5.0.107428
-dashboardUrl=http://localhost:9000/dashboard?id=Conference
-ceTaskId=da56423c-fb9d-4888-9d8e-bb077bd7ee4e
-ceTaskUrl=http://localhost:9000/api/ce/task?id=da56423c-fb9d-4888-9d8e-bb077bd7ee4e
