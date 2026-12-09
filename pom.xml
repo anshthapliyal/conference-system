@@ -27,19 +27,6 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>ConferenceManagementSystem</name>
 	<description>Conference Management System Project for Spring Boot</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
 	<dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
